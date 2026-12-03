@@ -1159,7 +1159,8 @@
     // fetch (wymaga serwera HTTP).
     let LEAGUE = window.__LEAGUE_DATA__;
     if (!LEAGUE) {
-      const [standings, matchups, draft, rosters, franchises, playoffs, trivia, rivalries] = await Promise.all([
+      LEAGUE = {};
+      [LEAGUE.standings, LEAGUE.matchups, LEAGUE.draft, LEAGUE.rosters, LEAGUE.franchises, LEAGUE.playoffs, LEAGUE.trivia, LEAGUE.rivalries] = await Promise.all([
         fetch('data/standings.json').then(r => r.json()),
         fetch('data/matchups.json').then(r => r.json()),
         fetch('data/draft.json').then(r => r.json()),
@@ -1169,7 +1170,6 @@
         fetch('data/trivia.json').then(r => r.json()),
         fetch('data/rivalries.json').then(r => r.json())
       ]);
-      LEAGUE = { standings, matchups, draft, rosters, franchises, playoffs, trivia, rivalries };
     }
     const { standings, matchups, draft, rosters, franchises, playoffs, trivia, rivalries } = LEAGUE;
 
@@ -1177,7 +1177,7 @@
 
     // ----- Ustal ostatni pełny sezon (domyślny wybór w selekcie) -----
     // Szukamy od najnowszego roku, pomijamy sezon w którym
-    // żadna drużyna nie ma jeszcze rozegranych meczów (np. 2026 przed draftem)
+    // żadna drużyna nie ma jeszcze rozegranych meczów (przyszły sezon przed draftem)
     let defaultSeason = null;
     for (const y of [...years].reverse()) {
       const teams = standings[y];
@@ -1198,7 +1198,7 @@
       const eyebrow = tbody.closest('section').querySelector('.eyebrow');
       tbody.innerHTML = '';
 
-      // Sezon jeszcze nie istnieje w danych (np. 2026 przed rozpoczęciem)
+      // Sezon jeszcze nie istnieje w danych (przyszły sezon przed rozpoczęciem)
       if (!(year in standings)) {
         tbody.innerHTML =
           `<tr><td colspan="7" style="padding:3rem 1.5rem;text-align:center;color:var(--ink-soft);font-family:var(--font-mono);font-size:0.95rem;">` +
@@ -1334,18 +1334,20 @@
       const eyebrow = grid.closest('section').querySelector('.eyebrow');
       grid.innerHTML = '';
 
-      // Notatka dla 2026 – draft jeszcze się nie odbył
+      // Notatka gdy draft dla wybranego roku jeszcze się nie odbył
+      // (draft nie istnieje w danych = składy to przeniesienie z poprzedniego sezonu)
       let existingNote = sectionWrap.querySelector('.roster-note');
-      if (year === '2026') {
+      const previousYear = (parseInt(year) - 1).toString();
+      if (!(year in draft)) {
         if (!existingNote) {
           existingNote = document.createElement('div');
           existingNote.className = 'roster-note';
           sectionWrap.insertBefore(existingNote, grid);
         }
         existingNote.textContent =
-          'Draft 2026 jeszcze się nie odbył — pokazany skład to przeniesienie z sezonu 2025.';
+          `Draft ${year} jeszcze się nie odbył — pokazany skład to przeniesienie z sezonu ${previousYear}.`;
       } else {
-        // W innych latach notatka nie jest potrzebna
+        // Draft istnieje – nie pokazujemy notatki
         if (existingNote) existingNote.remove();
       }
 
@@ -2037,7 +2039,7 @@
 
     const select = document.getElementById('season-select');
 
-    // Opcje: wszystkie lata z rosters.json (zawiera też 2026), malejąco
+    // Opcje: wszystkie lata z rosters.json i standings.json (w tym przyszłe), malejąco
     const allYears = [...new Set([...Object.keys(rosters), ...Object.keys(standings)])]
       .sort((a, b) => parseInt(a) - parseInt(b));
 

@@ -32,6 +32,9 @@ from espn_api.football import League
 # bezpośrednio z JSON API.
 import requests
 
+# Bundle league-data.js używany przez index.html (również przez file://)
+from build_league_data import build_bundle
+
 
 def _clean_text(text):
     """Naprawia zepsute kodowanie znaków (np. double-encoded UTF-8) w tekście z ESPN API."""
@@ -1237,10 +1240,45 @@ if __name__ == "__main__":
     print(f"Playoffy: {len(playoff_ok_years)}/{total_years} sezonów OK, "
           f"nietypowe: {playoff_unusual_years or 'brak'}")
 
-    # 9. Zapisujemy wyniki do plików JSON w folderze data/
-    #    Path("data") tworzy obiekt ścieżki – mkdir tworzy folder, jeśli nie istnieje
+    # 9. Łączymy świeżo pobrane dane z tym, co już jest na dysku.
+    #    Bez SWID/ESPN_S2 lata 2012–2018 nie są pobierane – bez tego scalenia
+    #    zostałyby nadpisane pustymi plikami. Dotyczy też lat, których pobranie
+    #    nie udało się w tym przebiegu.
     output_dir = Path("data")
     output_dir.mkdir(exist_ok=True)
+
+    def is_empty(value):
+        if isinstance(value, dict):
+            return not value or (set(value) == {"rounds"} and not value["rounds"])
+        return not value
+
+    for name, fresh in (
+        ("standings", all_standings),
+        ("matchups", all_matchups),
+        ("rosters", all_rosters),
+        ("draft", all_drafts),
+        ("playoffs", all_playoffs),
+    ):
+        path = output_dir / f"{name}.json"
+        saved = json.loads(path.read_text(encoding="utf-8")) if path.exists() else {}
+        reused = [year for year, data in saved.items()
+                  if year not in fresh or is_empty(fresh[year])]
+        fresh.update({year: data for year, data in saved.items() if year in reused})
+        if reused:
+            print(f"[merge] {name}: zachowano z dysku {len(reused)} sezonów: "
+                  f"{', '.join(sorted(reused))}")
+
+    # Stabilna kolejność lat (2012, 2013, ...) niezależnie od tego, które
+    # sezony pobrano w tym przebiegu – inaczej git pokazuje przepisanie
+    # całych plików, choć zmienił się tylko bieżący sezon.
+    def sort_years(data):
+        return {year: data[year] for year in sorted(data, key=lambda y: int(y))}
+
+    all_standings = sort_years(all_standings)
+    all_matchups = sort_years(all_matchups)
+    all_rosters = sort_years(all_rosters)
+    all_drafts = sort_years(all_drafts)
+    all_playoffs = sort_years(all_playoffs)
 
     # Zapis tabeli wyników (standings)
     standings_path = output_dir / "standings.json"
@@ -1289,6 +1327,11 @@ if __name__ == "__main__":
     trivia_path = output_dir / "trivia.json"
     with open(trivia_path, "w", encoding="utf-8") as f:
         json.dump(trivia, f, indent=2, ensure_ascii=False)
+
+    # 9. Przebuduj bundle dla index.html – bez tego strona (zwłaszcza file://)
+    #    czytałaby starą wersję danych i nie pokazywała bieżącego sezonu.
+    bundle_path = build_bundle(output_dir)
+    print(f"\nZapisano bundle:     {bundle_path}")
 
     # 10. Podsumowanie w konsoli
     print(f"\nZapisano standings:   {standings_path}")
