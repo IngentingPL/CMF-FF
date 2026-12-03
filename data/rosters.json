@@ -11582,16 +11582,6 @@
           "proTeam": "PHI"
         },
         {
-          "name": "Bhayshul Tuten",
-          "position": "RB",
-          "proTeam": "JAX"
-        },
-        {
-          "name": "David Bailey",
-          "position": "DE",
-          "proTeam": "NYJ"
-        },
-        {
           "name": "Deebo Samuel Sr.",
           "position": "WR",
           "proTeam": "SF"
@@ -11600,6 +11590,16 @@
           "name": "Devin Lloyd",
           "position": "LB",
           "proTeam": "CAR"
+        },
+        {
+          "name": "Jonathan Taylor",
+          "position": "RB",
+          "proTeam": "IND"
+        },
+        {
+          "name": "Josiah Trotter",
+          "position": "LB",
+          "proTeam": "TB"
         }
       ]
     },
@@ -12032,9 +12032,9 @@
           "proTeam": "ATL"
         },
         {
-          "name": "Chig Okonkwo",
+          "name": "T.J. Hockenson",
           "position": "TE",
-          "proTeam": "WSH"
+          "proTeam": "MIN"
         }
       ]
     }
