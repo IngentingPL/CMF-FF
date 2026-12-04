@@ -11922,11 +11922,6 @@
           "proTeam": "BAL"
         },
         {
-          "name": "Tyler Warren",
-          "position": "TE",
-          "proTeam": "IND"
-        },
-        {
           "name": "George Pickens",
           "position": "WR",
           "proTeam": "DAL"
@@ -11945,6 +11940,11 @@
           "name": "Bo Nix",
           "position": "QB",
           "proTeam": "DEN"
+        },
+        {
+          "name": "Sam LaPorta",
+          "position": "TE",
+          "proTeam": "DET"
         }
       ]
     },
