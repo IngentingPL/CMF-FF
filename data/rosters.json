@@ -11802,11 +11802,6 @@
           "proTeam": "NE"
         },
         {
-          "name": "Malik Nabers",
-          "position": "WR",
-          "proTeam": "NYG"
-        },
-        {
           "name": "Javonte Williams",
           "position": "RB",
           "proTeam": "DAL"
@@ -11860,6 +11855,11 @@
           "name": "Budda Baker",
           "position": "S",
           "proTeam": "ARI"
+        },
+        {
+          "name": "Rashid Shaheed",
+          "position": "WR",
+          "proTeam": "SEA"
         }
       ]
     },
