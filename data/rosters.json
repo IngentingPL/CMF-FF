@@ -11647,11 +11647,6 @@
           "proTeam": "JAX"
         },
         {
-          "name": "Ernest Jones IV",
-          "position": "LB",
-          "proTeam": "SEA"
-        },
-        {
           "name": "Matthew Golden",
           "position": "WR",
           "proTeam": "GB"
@@ -11685,6 +11680,11 @@
           "name": "Cam Little",
           "position": "K",
           "proTeam": "JAX"
+        },
+        {
+          "name": "Evan Williams",
+          "position": "S",
+          "proTeam": "GB"
         }
       ]
     },
