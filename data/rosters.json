@@ -11582,11 +11582,6 @@
           "proTeam": "PHI"
         },
         {
-          "name": "Deebo Samuel Sr.",
-          "position": "WR",
-          "proTeam": "SF"
-        },
-        {
           "name": "Devin Lloyd",
           "position": "LB",
           "proTeam": "CAR"
@@ -11600,6 +11595,11 @@
           "name": "Josiah Trotter",
           "position": "LB",
           "proTeam": "TB"
+        },
+        {
+          "name": "Xavier Gipson",
+          "position": "WR",
+          "proTeam": "NYG"
         }
       ]
     },
@@ -11762,11 +11762,6 @@
           "proTeam": "JAX"
         },
         {
-          "name": "Chimere Dike",
-          "position": "WR",
-          "proTeam": "TEN"
-        },
-        {
           "name": "Tony Pollard",
           "position": "RB",
           "proTeam": "TEN"
@@ -11775,6 +11770,11 @@
           "name": "Nick Bolton",
           "position": "LB",
           "proTeam": "KC"
+        },
+        {
+          "name": "Jakobi Meyers",
+          "position": "WR",
+          "proTeam": "JAX"
         }
       ]
     },
