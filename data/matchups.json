@@ -5483,6 +5483,26 @@
         "away_team": "Helsinki Reindeer",
         "away_score": 129.34
       }
+    ],
+    "13": [
+      {
+        "home_team": "Bytom Amateurs",
+        "home_score": 74.32,
+        "away_team": "Poznan Festung",
+        "away_score": 114.48
+      },
+      {
+        "home_team": "Lublin Gnagare",
+        "home_score": 66.22,
+        "away_team": "MMz Old Goats",
+        "away_score": 92.46
+      },
+      {
+        "home_team": "Chicago Scrubs",
+        "home_score": 90.46,
+        "away_team": "Helsinki Reindeer",
+        "away_score": 104.22
+      }
     ]
   }
 }
