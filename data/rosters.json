@@ -11577,11 +11577,6 @@
           "proTeam": "CAR"
         },
         {
-          "name": "Dallas Goedert",
-          "position": "TE",
-          "proTeam": "PHI"
-        },
-        {
           "name": "Devin Lloyd",
           "position": "LB",
           "proTeam": "CAR"
@@ -11597,9 +11592,14 @@
           "proTeam": "TB"
         },
         {
-          "name": "Xavier Gipson",
+          "name": "Dalton Kincaid",
+          "position": "TE",
+          "proTeam": "BUF"
+        },
+        {
+          "name": "Pat Bryant",
           "position": "WR",
-          "proTeam": "NYG"
+          "proTeam": "DEN"
         }
       ]
     },
@@ -11672,11 +11672,6 @@
           "proTeam": "CIN"
         },
         {
-          "name": "Emmett Johnson",
-          "position": "RB",
-          "proTeam": "KC"
-        },
-        {
           "name": "Cam Little",
           "position": "K",
           "proTeam": "JAX"
@@ -11685,6 +11680,11 @@
           "name": "Evan Williams",
           "position": "S",
           "proTeam": "GB"
+        },
+        {
+          "name": "Zach Charbonnet",
+          "position": "RB",
+          "proTeam": "SEA"
         }
       ]
     },
@@ -11797,11 +11797,6 @@
           "proTeam": "NYJ"
         },
         {
-          "name": "A.J. Brown",
-          "position": "WR",
-          "proTeam": "NE"
-        },
-        {
           "name": "Javonte Williams",
           "position": "RB",
           "proTeam": "DAL"
@@ -11832,11 +11827,6 @@
           "proTeam": "HOU"
         },
         {
-          "name": "Carson Schwesinger",
-          "position": "LB",
-          "proTeam": "CLE"
-        },
-        {
           "name": "Saquon Barkley",
           "position": "RB",
           "proTeam": "PHI"
@@ -11860,6 +11850,16 @@
           "name": "Rashid Shaheed",
           "position": "WR",
           "proTeam": "SEA"
+        },
+        {
+          "name": "Malik Nabers",
+          "position": "WR",
+          "proTeam": "NYG"
+        },
+        {
+          "name": "Nakobe Dean",
+          "position": "LB",
+          "proTeam": "LV"
         }
       ]
     },
@@ -11987,11 +11987,6 @@
           "proTeam": "SF"
         },
         {
-          "name": "Jayden Daniels",
-          "position": "QB",
-          "proTeam": "WSH"
-        },
-        {
           "name": "Spencer Shrader",
           "position": "K",
           "proTeam": "IND"
@@ -12035,6 +12030,11 @@
           "name": "T.J. Hockenson",
           "position": "TE",
           "proTeam": "MIN"
+        },
+        {
+          "name": "DeVonta Smith",
+          "position": "WR",
+          "proTeam": "PHI"
         }
       ]
     }
