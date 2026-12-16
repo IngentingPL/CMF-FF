@@ -11577,11 +11577,6 @@
           "proTeam": "CAR"
         },
         {
-          "name": "Devin Lloyd",
-          "position": "LB",
-          "proTeam": "CAR"
-        },
-        {
           "name": "Jonathan Taylor",
           "position": "RB",
           "proTeam": "IND"
@@ -11600,6 +11595,11 @@
           "name": "Pat Bryant",
           "position": "WR",
           "proTeam": "DEN"
+        },
+        {
+          "name": "Jacob Rodriguez",
+          "position": "LB",
+          "proTeam": "MIA"
         }
       ]
     },
@@ -11992,11 +11992,6 @@
           "proTeam": "IND"
         },
         {
-          "name": "Bucky Irving",
-          "position": "RB",
-          "proTeam": "TB"
-        },
-        {
           "name": "Sonny Styles",
           "position": "LB",
           "proTeam": "WSH"
@@ -12032,9 +12027,14 @@
           "proTeam": "MIN"
         },
         {
-          "name": "DeVonta Smith",
+          "name": "Carnell Tate",
           "position": "WR",
-          "proTeam": "PHI"
+          "proTeam": "TEN"
+        },
+        {
+          "name": "Blake Corum",
+          "position": "RB",
+          "proTeam": "LAR"
         }
       ]
     }
