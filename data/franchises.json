@@ -24,11 +24,11 @@
       2025,
       2026
     ],
-    "total_wins": 98,
+    "total_wins": 99,
     "total_losses": 110,
     "total_ties": 2,
-    "total_pf": 17347.36,
-    "total_pa": 18209.16,
+    "total_pf": 17484.3,
+    "total_pa": 18317.98,
     "championships": 1,
     "best_season": {
       "year": 2023,
@@ -76,10 +76,10 @@
       2026
     ],
     "total_wins": 82,
-    "total_losses": 108,
+    "total_losses": 109,
     "total_ties": 2,
-    "total_pf": 15966.48,
-    "total_pa": 16676.34,
+    "total_pf": 16037.94,
+    "total_pa": 16786.92,
     "championships": 3,
     "best_season": {
       "year": 2012,
@@ -130,10 +130,10 @@
       2026
     ],
     "total_wins": 78,
-    "total_losses": 110,
+    "total_losses": 111,
     "total_ties": 4,
-    "total_pf": 15134.34,
-    "total_pa": 16090.26,
+    "total_pf": 15200.32,
+    "total_pa": 16207.5,
     "championships": 3,
     "best_season": {
       "year": 2021,
@@ -187,11 +187,11 @@
       2025,
       2026
     ],
-    "total_wins": 109,
+    "total_wins": 110,
     "total_losses": 85,
     "total_ties": 4,
-    "total_pf": 18168.18,
-    "total_pa": 17381.2,
+    "total_pf": 18285.42,
+    "total_pa": 17447.18,
     "championships": 3,
     "best_season": {
       "year": 2017,
@@ -241,11 +241,11 @@
       2025,
       2026
     ],
-    "total_wins": 68,
+    "total_wins": 69,
     "total_losses": 70,
     "total_ties": 0,
-    "total_pf": 12191.5,
-    "total_pa": 11795.54,
+    "total_pf": 12302.08,
+    "total_pa": 11867.0,
     "championships": 0,
     "best_season": {
       "year": 2024,
@@ -470,10 +470,10 @@
       2026
     ],
     "total_wins": 55,
-    "total_losses": 49,
+    "total_losses": 50,
     "total_ties": 0,
-    "total_pf": 9844.04,
-    "total_pa": 9520.78,
+    "total_pf": 9952.86,
+    "total_pa": 9657.72,
     "championships": 0,
     "best_season": {
       "year": 2020,
