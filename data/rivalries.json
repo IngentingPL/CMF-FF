@@ -6,7 +6,7 @@
         "opponent_owner_id": "{0FC552E4-839F-4E37-8FE0-C199419E902C}",
         "opponent_name": "Bytom Amateurs",
         "opponent_previous_names": [],
-        "reg_wins": 16,
+        "reg_wins": 17,
         "reg_losses": 6,
         "reg_ties": 0,
         "po_wins": 1,
@@ -59,7 +59,7 @@
         "reg_ties": 0,
         "po_wins": 1,
         "po_losses": 1,
-        "po_ties": 0
+        "po_ties": 1
       },
       {
         "opponent_owner_id": "{9061726D-8B6A-44E9-A172-6D8B6A74E993}",
@@ -284,7 +284,7 @@
         "opponent_name": "Lublin Gnagare",
         "opponent_previous_names": [],
         "reg_wins": 6,
-        "reg_losses": 16,
+        "reg_losses": 17,
         "reg_ties": 0,
         "po_wins": 1,
         "po_losses": 1,
@@ -301,7 +301,7 @@
         "reg_ties": 0,
         "po_wins": 0,
         "po_losses": 2,
-        "po_ties": 0
+        "po_ties": 1
       },
       {
         "opponent_owner_id": "{4F1095CC-1DCD-427C-9095-CC1DCDE27C08}",
@@ -447,13 +447,13 @@
         "reg_ties": 0,
         "po_wins": 2,
         "po_losses": 0,
-        "po_ties": 0
+        "po_ties": 1
       },
       {
         "opponent_owner_id": "{F03851F0-CC62-4BE4-AA4E-527B3C400F74}",
         "opponent_name": "Chicago Scrubs",
         "opponent_previous_names": [],
-        "reg_wins": 8,
+        "reg_wins": 9,
         "reg_losses": 7,
         "reg_ties": 0,
         "po_wins": 1,
@@ -674,7 +674,7 @@
         "reg_ties": 0,
         "po_wins": 0,
         "po_losses": 0,
-        "po_ties": 0
+        "po_ties": 1
       },
       {
         "opponent_owner_id": "{CE9ECC27-6067-4AF5-9ECC-2760670AF56C}",
@@ -707,7 +707,7 @@
           "Vienna Schnitzels"
         ],
         "reg_wins": 10,
-        "reg_losses": 7,
+        "reg_losses": 8,
         "reg_ties": 0,
         "po_wins": 0,
         "po_losses": 0,
@@ -932,7 +932,7 @@
         "reg_ties": 0,
         "po_wins": 1,
         "po_losses": 1,
-        "po_ties": 0
+        "po_ties": 1
       },
       {
         "opponent_owner_id": "{5CC0CB32-58EC-4816-80CB-3258EC3816C5}",
@@ -993,7 +993,7 @@
           "Posen Festung",
           "Mosina Republicans"
         ],
-        "reg_wins": 7,
+        "reg_wins": 8,
         "reg_losses": 10,
         "reg_ties": 0,
         "po_wins": 0,
@@ -1918,7 +1918,7 @@
           "Minsk Maz Old Goats"
         ],
         "reg_wins": 7,
-        "reg_losses": 8,
+        "reg_losses": 9,
         "reg_ties": 0,
         "po_wins": 1,
         "po_losses": 1,
@@ -1937,7 +1937,7 @@
         "reg_ties": 0,
         "po_wins": 0,
         "po_losses": 0,
-        "po_ties": 0
+        "po_ties": 1
       },
       {
         "opponent_owner_id": "{2BB7E2D8-B832-4592-8292-4C1A86CAFBB8}",

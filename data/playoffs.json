@@ -1794,6 +1794,45 @@
     ]
   },
   "2026": {
-    "rounds": []
+    "rounds": [
+      {
+        "matchup_period": 16,
+        "games": [
+          {
+            "team_a": "Helsinki Reindeer",
+            "team_a_score": 0.0,
+            "team_b": "Lublin Gnagare",
+            "team_b_score": 0.0,
+            "winner": null,
+            "tier": "WINNERS_BRACKET",
+            "weeks": [
+              16
+            ]
+          },
+          {
+            "team_a": "Poznan Festung",
+            "team_a_score": 0.0,
+            "team_b": "Chicago Scrubs",
+            "team_b_score": 0.0,
+            "winner": null,
+            "tier": "LOSERS_CONSOLATION_LADDER",
+            "weeks": [
+              16
+            ]
+          },
+          {
+            "team_a": "MMz Old Goats",
+            "team_a_score": 0.0,
+            "team_b": "Bytom Amateurs",
+            "team_b_score": 0.0,
+            "winner": null,
+            "tier": "LOSERS_CONSOLATION_LADDER",
+            "weeks": [
+              16
+            ]
+          }
+        ]
+      }
+    ]
   }
 }
