@@ -11662,11 +11662,6 @@
           "proTeam": "CHI"
         },
         {
-          "name": "Jonah Coleman",
-          "position": "RB",
-          "proTeam": "DEN"
-        },
-        {
           "name": "Mike Gesicki",
           "position": "TE",
           "proTeam": "CIN"
@@ -11685,6 +11680,11 @@
           "name": "Zach Charbonnet",
           "position": "RB",
           "proTeam": "SEA"
+        },
+        {
+          "name": "Sean Tucker",
+          "position": "RB",
+          "proTeam": "TB"
         }
       ]
     },
@@ -11987,11 +11987,6 @@
           "proTeam": "SF"
         },
         {
-          "name": "Spencer Shrader",
-          "position": "K",
-          "proTeam": "IND"
-        },
-        {
           "name": "Sonny Styles",
           "position": "LB",
           "proTeam": "WSH"
@@ -12000,16 +11995,6 @@
           "name": "Davante Adams",
           "position": "WR",
           "proTeam": "LAR"
-        },
-        {
-          "name": "Mike Evans",
-          "position": "WR",
-          "proTeam": "SF"
-        },
-        {
-          "name": "C.J. Stroud",
-          "position": "QB",
-          "proTeam": "HOU"
         },
         {
           "name": "Tyler Bass",
@@ -12027,14 +12012,29 @@
           "proTeam": "MIN"
         },
         {
-          "name": "Carnell Tate",
-          "position": "WR",
-          "proTeam": "TEN"
-        },
-        {
           "name": "Blake Corum",
           "position": "RB",
           "proTeam": "LAR"
+        },
+        {
+          "name": "Tetairoa McMillan",
+          "position": "WR",
+          "proTeam": "CAR"
+        },
+        {
+          "name": "Fernando Mendoza",
+          "position": "QB",
+          "proTeam": "LV"
+        },
+        {
+          "name": "Matt Gay",
+          "position": "K",
+          "proTeam": "LV"
+        },
+        {
+          "name": "Anthony Hill Jr.",
+          "position": "LB",
+          "proTeam": "TEN"
         }
       ]
     }
