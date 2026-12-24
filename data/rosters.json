@@ -11632,11 +11632,6 @@
           "proTeam": "CLE"
         },
         {
-          "name": "Brandon Aubrey",
-          "position": "K",
-          "proTeam": "DAL"
-        },
-        {
           "name": "Joe Burrow",
           "position": "QB",
           "proTeam": "CIN"
@@ -11652,24 +11647,9 @@
           "proTeam": "GB"
         },
         {
-          "name": "Jordan Love",
-          "position": "QB",
-          "proTeam": "GB"
-        },
-        {
-          "name": "Luther Burden III",
-          "position": "WR",
-          "proTeam": "CHI"
-        },
-        {
           "name": "Mike Gesicki",
           "position": "TE",
           "proTeam": "CIN"
-        },
-        {
-          "name": "Cam Little",
-          "position": "K",
-          "proTeam": "JAX"
         },
         {
           "name": "Evan Williams",
@@ -11677,14 +11657,34 @@
           "proTeam": "GB"
         },
         {
-          "name": "Zach Charbonnet",
-          "position": "RB",
-          "proTeam": "SEA"
-        },
-        {
           "name": "Sean Tucker",
           "position": "RB",
           "proTeam": "TB"
+        },
+        {
+          "name": "Jeremiah Trotter Jr.",
+          "position": "LB",
+          "proTeam": "PHI"
+        },
+        {
+          "name": "Jason Sanders",
+          "position": "K",
+          "proTeam": "NYJ"
+        },
+        {
+          "name": "Chase Brown",
+          "position": "RB",
+          "proTeam": "CIN"
+        },
+        {
+          "name": "Jayden Daniels",
+          "position": "QB",
+          "proTeam": "WSH"
+        },
+        {
+          "name": "Deebo Samuel Sr.",
+          "position": "WR",
+          "proTeam": "SF"
         }
       ]
     },
