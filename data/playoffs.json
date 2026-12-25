@@ -1811,7 +1811,7 @@
           },
           {
             "team_a": "Poznan Festung",
-            "team_a_score": 0.0,
+            "team_a_score": 1.0,
             "team_b": "Chicago Scrubs",
             "team_b_score": 0.0,
             "winner": null,
@@ -1822,7 +1822,7 @@
           },
           {
             "team_a": "MMz Old Goats",
-            "team_a_score": 0.0,
+            "team_a_score": 4.2,
             "team_b": "Bytom Amateurs",
             "team_b_score": 0.0,
             "winner": null,
