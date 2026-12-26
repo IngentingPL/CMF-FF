@@ -57,9 +57,9 @@
         "reg_wins": 7,
         "reg_losses": 9,
         "reg_ties": 0,
-        "po_wins": 1,
+        "po_wins": 2,
         "po_losses": 1,
-        "po_ties": 1
+        "po_ties": 0
       },
       {
         "opponent_owner_id": "{9061726D-8B6A-44E9-A172-6D8B6A74E993}",
@@ -299,8 +299,8 @@
         "reg_wins": 13,
         "reg_losses": 10,
         "reg_ties": 0,
-        "po_wins": 0,
-        "po_losses": 3,
+        "po_wins": 1,
+        "po_losses": 2,
         "po_ties": 0
       },
       {
@@ -445,8 +445,8 @@
         "reg_wins": 10,
         "reg_losses": 13,
         "reg_ties": 0,
-        "po_wins": 3,
-        "po_losses": 0,
+        "po_wins": 2,
+        "po_losses": 1,
         "po_ties": 0
       },
       {
@@ -931,8 +931,8 @@
         "reg_losses": 7,
         "reg_ties": 0,
         "po_wins": 1,
-        "po_losses": 1,
-        "po_ties": 1
+        "po_losses": 2,
+        "po_ties": 0
       },
       {
         "opponent_owner_id": "{5CC0CB32-58EC-4816-80CB-3258EC3816C5}",

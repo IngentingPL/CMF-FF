@@ -11685,6 +11685,11 @@
           "name": "Deebo Samuel Sr.",
           "position": "WR",
           "proTeam": "SF"
+        },
+        {
+          "name": "Emeka Egbuka",
+          "position": "WR",
+          "proTeam": "TB"
         }
       ]
     },
@@ -11992,11 +11997,6 @@
           "proTeam": "WSH"
         },
         {
-          "name": "Davante Adams",
-          "position": "WR",
-          "proTeam": "LAR"
-        },
-        {
           "name": "Tyler Bass",
           "position": "K",
           "proTeam": "BUF"
@@ -12035,6 +12035,11 @@
           "name": "Anthony Hill Jr.",
           "position": "LB",
           "proTeam": "TEN"
+        },
+        {
+          "name": "Ashton Jeanty",
+          "position": "RB",
+          "proTeam": "LV"
         }
       ]
     }

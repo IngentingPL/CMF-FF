@@ -1800,9 +1800,9 @@
         "games": [
           {
             "team_a": "Helsinki Reindeer",
-            "team_a_score": 0.0,
+            "team_a_score": 40.3,
             "team_b": "Lublin Gnagare",
-            "team_b_score": 0.0,
+            "team_b_score": 43.16,
             "winner": null,
             "tier": "WINNERS_BRACKET",
             "weeks": [
@@ -1811,7 +1811,7 @@
           },
           {
             "team_a": "Poznan Festung",
-            "team_a_score": 1.0,
+            "team_a_score": 39.64,
             "team_b": "Chicago Scrubs",
             "team_b_score": 0.0,
             "winner": null,
@@ -1822,9 +1822,9 @@
           },
           {
             "team_a": "MMz Old Goats",
-            "team_a_score": 4.2,
+            "team_a_score": 11.6,
             "team_b": "Bytom Amateurs",
-            "team_b_score": 0.0,
+            "team_b_score": 23.04,
             "winner": null,
             "tier": "LOSERS_CONSOLATION_LADDER",
             "weeks": [
