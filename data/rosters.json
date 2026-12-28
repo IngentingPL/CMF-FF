@@ -11637,11 +11637,6 @@
           "proTeam": "CIN"
         },
         {
-          "name": "Travis Hunter",
-          "position": "WR",
-          "proTeam": "JAX"
-        },
-        {
           "name": "Matthew Golden",
           "position": "WR",
           "proTeam": "GB"
@@ -11690,6 +11685,11 @@
           "name": "Emeka Egbuka",
           "position": "WR",
           "proTeam": "TB"
+        },
+        {
+          "name": "Brian Branch",
+          "position": "S",
+          "proTeam": "DET"
         }
       ]
     },
