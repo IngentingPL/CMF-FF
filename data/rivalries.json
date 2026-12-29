@@ -57,8 +57,8 @@
         "reg_wins": 7,
         "reg_losses": 9,
         "reg_ties": 0,
-        "po_wins": 1,
-        "po_losses": 2,
+        "po_wins": 2,
+        "po_losses": 1,
         "po_ties": 0
       },
       {
@@ -930,8 +930,8 @@
         "reg_wins": 9,
         "reg_losses": 7,
         "reg_ties": 0,
-        "po_wins": 2,
-        "po_losses": 1,
+        "po_wins": 1,
+        "po_losses": 2,
         "po_ties": 0
       },
       {
