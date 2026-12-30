@@ -11582,11 +11582,6 @@
           "proTeam": "IND"
         },
         {
-          "name": "Josiah Trotter",
-          "position": "LB",
-          "proTeam": "TB"
-        },
-        {
           "name": "Dalton Kincaid",
           "position": "TE",
           "proTeam": "BUF"
@@ -11597,9 +11592,14 @@
           "proTeam": "DEN"
         },
         {
-          "name": "Jacob Rodriguez",
+          "name": "Drue Tranquill",
           "position": "LB",
-          "proTeam": "MIA"
+          "proTeam": "KC"
+        },
+        {
+          "name": "Quentin Lake",
+          "position": "CB",
+          "proTeam": "LAR"
         }
       ]
     },
@@ -11630,11 +11630,6 @@
           "name": "Harold Fannin Jr.",
           "position": "TE",
           "proTeam": "CLE"
-        },
-        {
-          "name": "Joe Burrow",
-          "position": "QB",
-          "proTeam": "CIN"
         },
         {
           "name": "Matthew Golden",
@@ -11690,6 +11685,11 @@
           "name": "Brian Branch",
           "position": "S",
           "proTeam": "DET"
+        },
+        {
+          "name": "Ernest Jones IV",
+          "position": "LB",
+          "proTeam": "SEA"
         }
       ]
     },
