@@ -11637,11 +11637,6 @@
           "proTeam": "GB"
         },
         {
-          "name": "Mike Gesicki",
-          "position": "TE",
-          "proTeam": "CIN"
-        },
-        {
           "name": "Evan Williams",
           "position": "S",
           "proTeam": "GB"
@@ -11682,14 +11677,19 @@
           "proTeam": "TB"
         },
         {
-          "name": "Brian Branch",
-          "position": "S",
-          "proTeam": "DET"
-        },
-        {
           "name": "Ernest Jones IV",
           "position": "LB",
           "proTeam": "SEA"
+        },
+        {
+          "name": "Jordyn Brooks",
+          "position": "LB",
+          "proTeam": "MIA"
+        },
+        {
+          "name": "Tyler Warren",
+          "position": "TE",
+          "proTeam": "IND"
         }
       ]
     },
