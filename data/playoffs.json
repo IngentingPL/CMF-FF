@@ -1802,7 +1802,7 @@
             "team_a": "Helsinki Reindeer",
             "team_a_score": 87.34,
             "team_b": "Lublin Gnagare",
-            "team_b_score": 106.56,
+            "team_b_score": 124.76,
             "winner": null,
             "tier": "WINNERS_BRACKET",
             "weeks": [
@@ -1824,9 +1824,9 @@
           },
           {
             "team_a": "MMz Old Goats",
-            "team_a_score": 51.9,
+            "team_a_score": 88.4,
             "team_b": "Bytom Amateurs",
-            "team_b_score": 33.44,
+            "team_b_score": 48.54,
             "winner": null,
             "tier": "LOSERS_CONSOLATION_LADDER",
             "weeks": [
@@ -1837,5 +1837,8 @@
         ]
       }
     ]
+  },
+  "2027": {
+    "rounds": []
   }
 }

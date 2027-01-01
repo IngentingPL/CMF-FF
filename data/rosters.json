@@ -11877,11 +11877,6 @@
           "proTeam": "SF"
         },
         {
-          "name": "Drake London",
-          "position": "WR",
-          "proTeam": "ATL"
-        },
-        {
           "name": "Colston Loveland",
           "position": "TE",
           "proTeam": "CHI"
@@ -11950,6 +11945,11 @@
           "name": "Sam LaPorta",
           "position": "TE",
           "proTeam": "DET"
+        },
+        {
+          "name": "Kaelon Black",
+          "position": "RB",
+          "proTeam": "SF"
         }
       ]
     },
